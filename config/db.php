@@ -5,9 +5,9 @@
  */
 
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'shkolla_digjitale_gjilan');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+define('DB_NAME', 'u226918518_shkolla');
+define('DB_USER', 'u226918518_shkolla');
+define('DB_PASS', 'Shkolla124.');
 define('DB_CHARSET', 'utf8mb4');
 
 define('SITE_NAME', 'Shkolla Digjitale Gjilan');
